@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+
+# Runtime artifacts (logs are generated, not source)
+logs/*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

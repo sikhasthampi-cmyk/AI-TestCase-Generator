@@ -1,0 +1,9 @@
+# Core dependencies for the AI Test Case Generator (Version 1).
+# Versions will be pinned once implementation begins.
+
+streamlit
+anthropic
+pandas
+openpyxl
+python-dotenv
+pytest
