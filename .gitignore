@@ -8,6 +8,9 @@ __pycache__/
 .venv/
 venv/
 
+# Test artifacts
+.pytest_cache/
+
 # Runtime artifacts (logs are generated, not source)
 logs/*.log
 
