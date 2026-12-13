@@ -4,7 +4,15 @@ An AI-powered application that helps QA engineers, software testers, and
 students generate software test cases from software requirements, using
 the Claude API.
 
-**Status:** Project skeleton created. Application logic not yet implemented.
+**Status:** Core Python modules implemented, including:
+
+- Claude API integration
+- Prompt construction
+- Response validation
+- Test case formatting
+- Excel export
+
+Unit tests are in place. The Streamlit application and AI QA Agent capabilities are under development.
 
 ## Documentation
 
